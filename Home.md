@@ -15,3 +15,4 @@
 * * [> Project info (prototypes, drawings, vision, etc)](https://drive.google.com/drive/folders/1oxweR5XuVfJsIynOLzLuFvZsvkAGITmV?usp=sharing)
 * * [> Deliverable 1 (Deliverable, drafts, etc)](https://drive.google.com/drive/folders/1JnvsyYJFsT739eomOGsiG-AjLLdwfFTm?usp=sharing)
 * * [> Deliverable 2 (Deliverable drafts, etc)](https://drive.google.com/drive/folders/1XBTTyjSswiMCuDhZ1yRZxP2HAaoeZy22?usp=sharing)
+* * [> Deliverable 3 (Deliverable drafts, etc)[(https://drive.google.com/drive/folders/1dIQWbqrJRZe-r57C-8PjOrVJzW9HjAQF?usp=sharing)
